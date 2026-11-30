@@ -7,13 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="BoxOfYellow.ConsoleMarkdownRenderer" Version="0.12.6" />
+    <PackageReference Include="BoxOfYellow.ConsoleMarkdownRenderer" Version="0.12.8" />
     <PackageReference Include="CommandLineParser" Version="2.9.1" />
     <PackageReference Include="Moq" Version="4.21.0" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />
 
-    <PackageReference Include="Microsoft.SqlServer.DACFx" Version="170.5.96" />
+    <PackageReference Include="Microsoft.SqlServer.DACFx" Version="170.6.60" />
   </ItemGroup>
 
   <ItemGroup>
